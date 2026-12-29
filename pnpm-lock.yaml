@@ -123,13 +123,13 @@ importers:
         version: 10.2.0(eslint@10.10.0(supports-color@7.2.0))
       eslint-import-resolver-typescript:
         specifier: 4.4.6
-        version: 4.4.6(eslint-plugin-import-x@4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.69.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)
+        version: 4.4.6(eslint-plugin-import-x@4.20.5(@typescript-eslint/parser@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.69.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)
       eslint-plugin-astro:
         specifier: 3.2.3
         version: 3.2.3(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@typescript-eslint/parser@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-jsx-a11y@6.10.2(eslint@10.10.0(supports-color@7.2.0)))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript-eslint@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))
       eslint-plugin-import-x:
-        specifier: 4.20.4
-        version: 4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.69.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)
+        specifier: 4.20.5
+        version: 4.20.5(@typescript-eslint/parser@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.69.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)
       eslint-plugin-no-only-tests:
         specifier: 3.4.0
         version: 3.4.0
@@ -172,7 +172,7 @@ importers:
         version: 10.10.0(supports-color@7.2.0)
       node:
         specifier: runtime:>=24
-        version: runtime:27.0.0-alpha.0.4.0
+        version: runtime:27.0.0-alpha.0.5.0
       prettier:
         specifier: 3.9.6
         version: 3.9.6
@@ -1284,8 +1284,8 @@ packages:
       typescript-eslint:
         optional: true
 
-  eslint-plugin-import-x@4.20.4:
-    resolution: {integrity: sha512-yQKYwPDIe4S/F59sqE2x3nsQVEbOC3WcSH1rVnkgWs0M8cIRyBIbW9VgOwu2LtrXAvFZ7F3Cdk34gZYdkvN5DQ==}
+  eslint-plugin-import-x@4.20.5:
+    resolution: {integrity: sha512-XdXiy7Lxh+K5wy4rWIIrZ+sGWI/fdwxCmc2qg67MiHCd+J3lRWZX/UuZBCHHCN1+lvqInMmmhCYobmWl+4hqtw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       '@typescript-eslint/parser': '*'
@@ -1722,7 +1722,7 @@ packages:
     resolution: {integrity: sha512-kQK9LGGFiHtrWiNhZtA7Qbw17AQz+dmsEKODRIVTXA9+e5MS/2gZEBhYJt13GrAz5/IOZKddH/0Z3TP/Zgo+yw==}
     engines: {node: '>=18'}
 
-  node@runtime:27.0.0-alpha.0.4.0:
+  node@runtime:27.0.0-alpha.0.5.0:
     resolution:
       type: variations
       variants:
@@ -1730,9 +1730,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-Sf5k/94ILE5cv9vIl7MxxYYHpzc/IvNQSJsQjefH5KU=
+            integrity: sha256-Ur3p/HsVxreQNuFkw8hXDRQr4dUXsQLr2vlwuA/wLAU=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-aix-ppc64.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-aix-ppc64.tar.gz
           targets:
             - cpu: ppc64
               os: aix
@@ -1740,9 +1740,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-XrOAcXK4oud32E5z4zKb3OhU6MP/NGu4z7coeQw5QcE=
+            integrity: sha256-ma8/W8aoAZ7nNh+QVZ97n2uvih43RkDiFbTTvB2HqCQ=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-darwin-arm64.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-darwin-arm64.tar.gz
           targets:
             - cpu: arm64
               os: darwin
@@ -1750,9 +1750,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-SzTqOrY5QbNHTiGF7DPj+mUgrpXtKSDwLgHl9sCuLEw=
+            integrity: sha256-csetWlTNg914J0KbIsLDOH5HQ3aUTsB1n0Y70Uopt2o=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-arm64.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-arm64.tar.gz
           targets:
             - cpu: arm64
               os: linux
@@ -1760,9 +1760,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-h5rNqBEXJjlens6TsQ3sC+lVrTmT3RrEgiOOdEYZ+a4=
+            integrity: sha256-sFENRxM0Sdb1N1fz0exVMtXS/X7WLqtfo6bGvrvuIuE=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-ppc64le.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-ppc64le.tar.gz
           targets:
             - cpu: ppc64le
               os: linux
@@ -1770,9 +1770,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-IDXQDl6NuS/Ro5k/yv2YyLcBpT/Q7CxKK63LnU1eyLA=
+            integrity: sha256-kj+1xBmu/fJy6dFIuEQhIGBM97QHiVsTBxOrPF18D5I=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-s390x.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-s390x.tar.gz
           targets:
             - cpu: s390x
               os: linux
@@ -1780,9 +1780,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-8sQyT+Vtnqtz7he5CHZN/MC7pjuCwd1sMK0qcwKA8/s=
+            integrity: sha256-dELIvBUdprt9I/11nfeYj7clc+tUX9oXvg0uDa1hxnw=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-x64-musl.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-x64-musl.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -1791,9 +1791,9 @@ packages:
             archive: tarball
             bin:
               node: bin/node
-            integrity: sha256-6EA+TQDq378ZVR+EaotyA24CWoTdoy/z5Gu9ifo2t/g=
+            integrity: sha256-maOjL/XmGKmVyfqzxgSw2rvsqVhgx2e6vPLsEG+NTDc=
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-x64.tar.gz
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-linux-x64.tar.gz
           targets:
             - cpu: x64
               os: linux
@@ -1801,10 +1801,10 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-BA/LfPLxKji61zgUgy7NR1MClE7IwS5CbM745jEMn1E=
-            prefix: node-v27.0.0-alpha.0.4.0-win-arm64
+            integrity: sha256-Exg5YR9H07J+oQCt5YPdRGXd/iqZebtLMKTm3wq4oMY=
+            prefix: node-v27.0.0-alpha.0.5.0-win-arm64
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-win-arm64.zip
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-win-arm64.zip
           targets:
             - cpu: arm64
               os: win32
@@ -1812,14 +1812,14 @@ packages:
             archive: zip
             bin:
               node: node.exe
-            integrity: sha256-tpDcn4IGNL1ZXsKS3J2HERnnGZQE5B7wyrimg9g/4LA=
-            prefix: node-v27.0.0-alpha.0.4.0-win-x64
+            integrity: sha256-srY+msC1J/siFQ243+5dzjAT6e2UlBaUYh2ghXoLBLE=
+            prefix: node-v27.0.0-alpha.0.5.0-win-x64
             type: binary
-            url: https://nodejs.org/download/release/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-win-x64.zip
+            url: https://nodejs.org/download/release/v27.0.0-alpha.0.5.0/node-v27.0.0-alpha.0.5.0-win-x64.zip
           targets:
             - cpu: x64
               os: win32
-    version: 27.0.0-alpha.0.4.0
+    version: 27.0.0-alpha.0.5.0
     hasBin: true
 
   object-inspect@1.13.3:
@@ -3287,7 +3287,7 @@ snapshots:
     optionalDependencies:
       unrs-resolver: 1.13.0
 
-  eslint-import-resolver-typescript@4.4.6(eslint-plugin-import-x@4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.69.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0):
+  eslint-import-resolver-typescript@4.4.6(eslint-plugin-import-x@4.20.5(@typescript-eslint/parser@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.69.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
       debug: 4.4.3(supports-color@7.2.0)
       eslint: 10.10.0(supports-color@7.2.0)
@@ -3298,7 +3298,7 @@ snapshots:
       tinyglobby: 0.2.17
       unrs-resolver: 1.13.0
     optionalDependencies:
-      eslint-plugin-import-x: 4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.69.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)
+      eslint-plugin-import-x: 4.20.5(@typescript-eslint/parser@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.69.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -3323,7 +3323,7 @@ snapshots:
       - '@emnapi/runtime'
       - supports-color
 
-  eslint-plugin-import-x@4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.69.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0):
+  eslint-plugin-import-x@4.20.5(@typescript-eslint/parser@8.77.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.69.0(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.10.0(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
       cjs-module-lexer: 2.3.0
       comment-parser: 1.4.1
@@ -3852,7 +3852,7 @@ snapshots:
 
   node-releases@2.0.57: {}
 
-  node@runtime:27.0.0-alpha.0.4.0: {}
+  node@runtime:27.0.0-alpha.0.5.0: {}
 
   object-inspect@1.13.3:
     optional: true
